@@ -7,7 +7,7 @@ Welcome to the **OpenJII** Project Wiki! This space serves as the central docume
 - 📌 [Definition of Ready (DoR)](https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Definition-of-Ready-%E2%80%90-DoR)
 - ✅ [Definition of Done (DoD)](https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Definition-of-Done-%E2%80%90-DoD)
 - 🚩 [Milestones](https://github.com/Jan-IngenHousz-Institute/open-jii/milestones)
-- 📋 [Project Board](https://github.com/orgs/Jan-IngenHousz-Institute/projects/)
+- 📋 [Project Board](https://github.com/orgs/Jan-IngenHousz-Institute/projects/1)
 
 ## Quick Links
 
