@@ -50,4 +50,25 @@ A user story or feature is **Ready** when it meets the following criteria, combi
 - Dependencies are identified, and no external dependencies exist that would prevent story completion.
 - If the feature requires frontend development, **approved designs or mockups must be attached**.
 
+## Process
+```mermaid
+flowchart LR
+    A[Ticket is added to Backlog] --> B[Ticket needs to be made Ready]
+    B --> C[Ticket with content]
+    C --> D{Team verifies if ticket is really ready}
+    D -- No --> B
+    D -- Yes --> E[Set ticket status to 'Ready']
+    E --> F[Ticket is Ready]
+    F --> H[Ticket is picked up and moved to 'In progress']
+
+classDef black fill:#000,color:#fff
+classDef yellow fill:#ffdd57,color:#000
+classDef orange fill:#ff7f50,color:#000
+classDef green fill:#00cc66,color:#000
+
+class A,C,F,G,H black
+class B,E yellow
+class D orange
+```
+
 A story is considered **Ready** only when all of these criteria are satisfied.
