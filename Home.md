@@ -16,7 +16,7 @@ Welcome to the **OpenJII** Project Wiki! This space serves as the central docume
 
 ## Contributing
 
-We welcome and encourage contributions! To start contributing, please review our [Contribution Guidelines](https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Contributing).
+We welcome and encourage contributions! To start contributing, please review our [Contribution Guidelines][(https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Contributing](https://github.com/Jan-IngenHousz-Institute/open-jii?tab=coc-ov-file)).
 
 If you have questions or need assistance, please reach out via our [Discussion Page](https://github.com/Jan-IngenHousz-Institute/open-jii/discussions).
 
