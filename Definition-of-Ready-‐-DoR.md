@@ -1,5 +1,3 @@
-# Definition of Ready (DoR)
-
 A user story or feature is **Ready** when it meets the following criteria, combining the INVEST framework and detailed requirements:
 
 ## INVEST Criteria
