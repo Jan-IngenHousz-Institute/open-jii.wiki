@@ -47,21 +47,23 @@ openJII user can log in using various authentication methods, using their email 
 ***
 
 # Hardware
-Devices, sensors and other hardware connected to the internet and capable of transmitting data (ie: Internet of Things, or Edge Computing) can, in limited cases, be linked to the openJII data platform. openJII aims to allow its users to connect a variety of internet connected hardware to their experiments, so as to provide measurement data and other data for the experiment.
+Devices, sensors and other hardware connected to the internet and capable of transmitting and/or receiving data (ie: Internet of Things, or Edge Computing) can, in limited cases, be linked to the openJII data platform. openJII aims to allow its users to connect a variety of internet connected hardware to their experiments, so as to provide measurement data and other data for the experiment.
 
 
 ## Sensors
-Sensors form a specific subgroup of hardware, which form a core focus for the hardware connectivity options with the openJII data platform. Sensors are (passive) devices capable of sensing and/or measuring physical properties. In general, sensors can record, indicate, or otherwise respond to these physical properties. In openJII terminology, sensors are generally passive and require no significant human intervention or actions after setting up and connecting them to the openJII platform. This is opposed to 'devices', which do require human action.
+Sensors form a specific subgroup of hardware, which form a core focus for the hardware connectivity options with the openJII data platform. Sensors are (passive, autonomous) devices capable of sensing and/or measuring physical properties. In general, sensors can record, indicate, or otherwise respond to these physical properties. In openJII terminology, sensors are generally autonomous and require no significant human intervention or actions after setting up and connecting them to the openJII platform. This is opposed to 'devices', which do require human action in order to function.
 
 ## Devices
-Devices are hardware that can contain sensors and require regular human intervention or action, in order to function and collect (or transmit) data. In other words, the equivalent of 'active sensors'.
+Devices are hardware that can contain sensors and require regular human intervention or action, in order to function and collect (or transmit) data. In other words, the equivalent of 'manual sensors', or 'user activated sensors'.
 
 ### Protocols
-Some devices ('active sensors') require protocols to function. Protocols are sets of (machine) instructions for devices, in order to take specific measurements. openJII supports distribution and application of such protocols, in order for active sensory devices to function properly.
+Some sensors and devices require protocols to function. Protocols are sets of (machine) instructions for devices, in order to take specific measurements. openJII supports distribution and application of such protocols, in order for autonomous and manual sensory devices to function properly.
 
 ## Other devices
-Besides regular sensor devices, openJII can support 'other devices'. These are explicitly outside the domain of sensors and sensory devices, but rather provide functions to support other hardware. Eg: networking hubs, signal transmitters.
+Besides regular sensor devices, openJII can support 'other devices'. These are explicitly outside the domain of sensors and sensory devices, but rather provide functions to support other hardware. Eg: networking hubs, signal transmitters, battery packs, other peripherals.
 
 ## Actuators
-(TBD) Actuators are the opposite of sensors: they perform actions in the physical world, to manipulate some physical property. An advanced sensory device, for example, could be remotely controlled to adjust its orientation or location. Eg: a remote controlled, movable camera.
+(TBD) Actuators are the opposite of sensors: they perform actions in the physical world, to manipulate some physical property. An advanced sensory device, for example, could be remotely controlled to adjust its physical orientation or location. Eg: a remote controlled, movable camera. Whether and how the platform supports sending signals to actuators is not yet defined.
+
+(More will be added later)
 
