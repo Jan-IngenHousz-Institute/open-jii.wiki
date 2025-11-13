@@ -1,6 +1,6 @@
-# OpenJII Project Wiki
+# openJII Project Wiki
 
-Welcome to the **OpenJII** Project Wiki! This space serves as the central documentation hub to support the OpenJII team and contributors.
+Welcome to the **openJII** Project Wiki! This space serves as the central documentation hub to support the openJII team and contributors.
 
 ## Key Resources
 
@@ -21,4 +21,4 @@ We welcome and encourage contributions! To start contributing, please review our
 
 If you have questions or need assistance, please reach out via our [Discussion Page](https://github.com/Jan-IngenHousz-Institute/open-jii/discussions).
 
-Thank you for contributing to the **OpenJII** Project!
+Thank you for contributing to the **openJII** Project!
