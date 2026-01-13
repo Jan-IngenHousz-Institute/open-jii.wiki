@@ -9,7 +9,7 @@
 One step in the DoD process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/expert/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
 
 if a issue/story can be tested:
-- dev moves item to In Testing and assigns the persons who should test this
+- developer moves item to "In Testing"lane and assigns the persons who should test this
 
 When an issue is found:
 - if no clear bug:
@@ -17,10 +17,10 @@ When an issue is found:
   - notify developer via #jii-team and @mention developer
   - if final decision: put in Comment in github
 - if clear bug about a issue/story that was very recently developed
-  - Add Comment about finding(s) to issue and mention the developer in this comment and make sure he's assigned to it. If first test is completed: move issues to In Progress
-  - Developer fixes issues and asks for retest (via Comment or Slack) and moves issue to In Testing.
+  - Add Comment about finding(s) to issue and mention the developer in this comment and make sure he's assigned to it. If first test is completed: move issues to "In Progress" lane
+  - Developer fixes issues and asks for retest (via Comment or Slack) and moves issue to "In Testing" lane.
 - if clear bug about a issue/story that was developed longer time ago:
-  - add new issue (type: bug) to same Epic & Milestone in Ready lane
+  - add new issue (type: bug) to same Epic & Milestone in "Ready" lane
   - mention original story ID (#123) at top of description
   - notify developer through assigning the issue to them
 
