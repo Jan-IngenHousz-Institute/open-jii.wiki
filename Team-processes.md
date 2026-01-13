@@ -39,7 +39,7 @@ In the future we'd like to release more often, but for now once per week on set 
 
 A release to PROD needs a manual trigger by DevOps/Lead-SEs.
 A release results in a bit of downtime for the platform depending on how deployment went(success/failure) .
-When the deploy started a message in #openii (JII-Lab Slack) is posted so the team knows there was an update and which features are included.
+When the deploy started a message in #openii (JII-Lab Slack) is posted so the team knows there was an update and which features are included. Larger updates need an update in the Documentation changelog as well: https://docs.openjii.org/docs/introduction/changelog-release-notes
 
 By default the last commit of dev is released to Prod, but it is possible to choose an earlier one. For instance when last commit wasn't stable or tested.
 
