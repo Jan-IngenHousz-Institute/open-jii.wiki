@@ -37,7 +37,7 @@ Deploying to PROD is important because we want the users to be able to use our n
 
 In the future we'd like to release more often, but for now once per week on set moment (tue/wed? time? TBD).
 
-A release from DEV- > PROD needs a manual trigger by DevOps/Lead-SEs.
+A release to PROD needs a manual trigger by DevOps/Lead-SEs.
 A release results in a bit of downtime for the platform depending on how deployment went(success/failure) .
 When the deploy started a message in #openii (JII-Lab Slack) is posted so the team knows there was an update and which features are included.
 
