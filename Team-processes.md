@@ -6,15 +6,20 @@
 
 
 ## Test procedure
-Testing a story
-- if clear bug:
-  - add issue (type: bug) to same Epic & Milestone in Ready lane
-  - mention original story ID (#123) at top of description
-  - notify developer through assigning the issue to them
+One step in the DoD process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/expert/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
+
+
 - if no clear bug:
-  - temporary: discuss with Proxy PO Oebe
+  - discuss with Proxy PO Oebe
   - notify developer via #jii-team and @mention developer
   - if final decision: put in Comment in github
+- if clear bug about a issue/story that was very recently developed
+  - Add Comment about finding(s) to issue and mention the developer in this comment. If first test is completed: move issues to In Progress
+  - Developer fixes issues and asks for retest (via Comment or Slack) and moves issue to In Testing.
+- if clear bug about a issue/story that was developed longer time ago:
+  - add new issue (type: bug) to same Epic & Milestone in Ready lane
+  - mention original story ID (#123) at top of description
+  - notify developer through assigning the issue to them
 
 ## Deploy process
 In general we want to release fast and often - even to PROD and to have communicate towards dev-team and openJII (incl Customer Support) about this. No acceptance test by JII is needed.
