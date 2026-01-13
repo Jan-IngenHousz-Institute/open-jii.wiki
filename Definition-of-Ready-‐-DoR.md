@@ -1,3 +1,5 @@
+The definition of ready (DoR) is a set of criteria that ensures backlog items are actionable, clear, and feasible before (development) work begins. DoR improves communication, efficiency, and reduces errors by aligning team expectations upfront.
+
 A user story or feature is **Ready** when it meets the following criteria, combining the INVEST framework and detailed requirements:
 
 ## INVEST Criteria
