@@ -46,6 +46,6 @@ By default the last commit of dev is released to Prod, but it is possible to cho
 A full deploy takes around 17 minutes.
 
 **Logs of releases**
-PROD: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/production-release.yml
-DEV: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/dev-release.yml
+- PROD: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/production-release.yml
+- DEV: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/dev-release.yml
 
