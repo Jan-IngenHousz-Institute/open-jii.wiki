@@ -1,6 +1,6 @@
 # Definition of Done (DoD)
 
-> **Disclaimer**: Currently, we operate using **a single environment** (no separate dev/test/staging).  
+> **Disclaimer**: Currently, we operate using **a dual environment** (no separate test/staging, just dev&prod).  
 > Not all features involve traditional code changes (e.g., Databricks notebooks, data pipelines).  
 > The definition below accommodates these scenarios.
 
