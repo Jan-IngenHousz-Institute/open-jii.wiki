@@ -14,5 +14,5 @@ Testing a story
 - if no clear bug:
   - temporary: discuss with Proxy PO Oebe
   - notify developer via #jii-team and @mention developer
-  - if final decision: put in Comment in github (edited) 
+  - if final decision: put in Comment in github
 
