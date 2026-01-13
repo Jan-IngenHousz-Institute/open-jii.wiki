@@ -14,7 +14,7 @@ One step in the DoD process is Testing. Testing is a responsibility of the (full
   - notify developer via #jii-team and @mention developer
   - if final decision: put in Comment in github
 - if clear bug about a issue/story that was very recently developed
-  - Add Comment about finding(s) to issue and mention the developer in this comment. If first test is completed: move issues to In Progress
+  - Add Comment about finding(s) to issue and mention the developer in this comment and make sure he's assigned to it. If first test is completed: move issues to In Progress
   - Developer fixes issues and asks for retest (via Comment or Slack) and moves issue to In Testing.
 - if clear bug about a issue/story that was developed longer time ago:
   - add new issue (type: bug) to same Epic & Milestone in Ready lane
