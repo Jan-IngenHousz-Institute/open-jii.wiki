@@ -17,16 +17,16 @@ Testing a story
   - if final decision: put in Comment in github
 
 ## Deploy process
-In general we want to release fast and often - even to PROD, but we need to have a log/communication towards team and openJII (incl Customer Support) about this. No acceptance test by JII is needed.
+In general we want to release fast and often - even to PROD and to have communicate towards dev-team and openJII (incl Customer Support) about this. No acceptance test by JII is needed.
 
 The guidelines below are about 'regular' releases, not about hotfixes (TBD).
 
 ### Development environment (DEV)
 Deploying to DEV is important because:
-
 - a tester/developer can start testing
 - a UXer can do the UX checks (if they haven't been done via screensharing local yet)
 - a PO can take sneak preview of the functionality.
+
 After every merge of a PR a message is send to DevOps/Lead-SEs to ask for a manual approval.
 When they approve, a new release to DEV is started, which takes on average around 17 minutes depending on what changes you have. When the deploy started a message in #jii-team Slack is posted so the team knows there was an update.
 
