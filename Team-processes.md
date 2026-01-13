@@ -1,5 +1,9 @@
 ## UX check procedures
-- in Refinement: add label "Needs UX check” when appropriate
+The UX check (User Experience check) validated that the issues was developed according to the (static) UX design + is a check to check UX is real practice.
+
+In Refinement: add label "Needs UX check” when appropriate.
+
+When a issue/story can be checked:
 - after developing the story: developer moves it to “In Testing” lane and assigns UX'er (+ optionally notifies)
 - If UX check is done + all good: UXer removes label and adds Comment like: “UX check Done! You are the best!”
 - If UX check is done + fix needed: UXer adds label “UX fix needed” and adds Comment about UX check details. When fix is applied: add label "Needs UX check” and notify UXer for retest.
@@ -8,7 +12,9 @@
 ## Test procedure
 One step in the DoD process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/expert/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
 
-if a issue/story can be tested:
+In Refinement: add to description if the story should not be tested by the Tester/QA engineer but by someone else.
+
+When a issue/story can be tested:
 - developer moves item to "In Testing" lane and assigns the persons who should test this
 
 When an issue is found:
