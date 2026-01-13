@@ -16,3 +16,36 @@ Testing a story
   - notify developer via #jii-team and @mention developer
   - if final decision: put in Comment in github
 
+## Deploy process
+In general we want to release fast and often - even to PROD, but we need to have a log/communication towards team and openJII (incl Customer Support) about this. No acceptance test by JII is needed.
+
+The guidelines below are about 'regular' releases, not about hotfixes (TBD).
+
+### Development environment (DEV)
+Deploying to DEV is important because:
+
+- a tester/developer can start testing
+- a UXer can do the UX checks (if they haven't been done via screensharing local yet)
+- a PO can take sneak preview of the functionality.
+After every merge of a PR a message is send to DevOps/Lead-SEs to ask for a manual approval.
+When they approve, a new release to DEV is started, which takes on average around 17 minutes depending on what changes you have. When the deploy started a message in #jii-team Slack is posted so the team knows there was an update.
+
+To make sure all features that need to go to Prod are tested, no features should be added to Dev last minute. So we do a "feature freeze" on dev 24hrs before. During this feature freeze dev is not updated and a message about the features in drafted. After this a tester can give a GO on the release (or a NOGO).
+
+### Production environment (PROD)
+Deploying to PROD is important because we want the users to be able to use our newly developed features/fixes.
+
+In the future we'd like to release more often, but for now once per week on set moment (tue/wed? time? TBD).
+
+A release from DEV- > PROD needs a manual trigger by DevOps/Lead-SEs.
+A release results in a bit of downtime for the platform depending on how deployment went(success/failure) .
+When the deploy started a message in #openii (JII-Lab Slack) is posted so the team knows there was an update and which features are included.
+
+By default the last commit of dev is released to Prod, but it is possible to choose an earlier one. For instance when last commit wasn't stable or tested.
+
+A full deploy takes around 17 minutes.
+
+**Logs of releases**
+PROD: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/production-release.yml
+DEV: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/dev-release.yml
+
