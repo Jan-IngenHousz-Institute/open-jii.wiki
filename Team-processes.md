@@ -10,7 +10,7 @@ When a issue/story can be checked:
 
 
 ## Test procedure
-One step in the DoD process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/expert/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
+One step in the [DoD](https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Definition-of-Done-%E2%80%90-DoD) process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/expert/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
 
 In Refinement: add to description if the story should not be tested by the Tester/QA engineer but by someone else.
 
