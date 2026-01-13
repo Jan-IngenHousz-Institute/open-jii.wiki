@@ -8,7 +8,10 @@
 ## Test procedure
 One step in the DoD process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/expert/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
 
+if a issue/story can be tested:
+- dev moves item to In Testing and assigns the persons who should test this
 
+When an issue is found:
 - if no clear bug:
   - discuss with Proxy PO Oebe
   - notify developer via #jii-team and @mention developer
