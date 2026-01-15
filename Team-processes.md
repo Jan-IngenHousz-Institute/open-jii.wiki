@@ -23,7 +23,7 @@ When an issue is found:
   - notify developer via #jii-team and @mention developer
   - if final decision: put in Comment in github
 - if clear bug about a issue/story that was very recently developed
-  - Add Comment about finding(s) to issue, mention the developer in this comment and make sure he's assigned to it. If first test is completed: move issue to "In Progress" lane
+  - Add Comment about finding(s) to issue, mention the developer in this comment and make sure he's assigned to it. If first test round is completed: move issue to "In Progress" lane
   - Developer fixes issues and asks for retest (via Comment or Slack) and moves issue to "In Testing" lane.
 - if clear bug about a issue/story that was developed longer time ago:
   - add new issue (type: bug) to same Epic & Milestone in "Ready" lane
