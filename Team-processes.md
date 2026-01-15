@@ -30,10 +30,10 @@ When an issue is found:
   - mention original story ID (#123) at top of description
   - notify developer through assigning the issue to them
 
-"Approved by tester"
+If the issues is completely approved by the tester but the UXcheck/UXfix/UXretest is still open, add the "Approvedbytester" label to indicate that the Test is done and the item can go to Done once the UX is approved as well.
 
 ## Deploy process
-In general we want to release fast and often - even to PROD and to have communicate towards dev-team and openJII (incl Customer Support) about this. No acceptance test by JII is needed.
+In general we want to release fast and often - even to PROD - and to communicate towards dev-team and openJII (incl Customer Support) about this. No acceptance test by JII is needed.
 
 The guidelines below are about 'regular' releases, not about hotfixes (TBD).
 
