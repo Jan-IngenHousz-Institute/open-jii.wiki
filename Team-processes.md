@@ -41,12 +41,12 @@ The guidelines below are about 'regular' releases, not about hotfixes (TBD).
 Deploying to DEV is important because:
 - a tester/developer can start testing
 - a UXer can do the UX checks (if they haven't been done via screensharing local yet)
-- a PO can take sneak preview of the functionality.
+- a PO can take a sneak preview of the functionality.
 
-After every merge of a PR a message is send to DevOps/Lead-SEs to ask for a manual approval.
-When they approve, a new release to DEV is started, which takes on average around 17 minutes depending on what changes you have. When the deploy started a message in #jii-team Slack is posted manually so the team knows there was an update.
+After every merge of a PR a message is sent to DevOps/Lead-SEs to ask for a manual approval.
+When they approve, a new release to DEV is started, which takes on average around 17 minutes depending on what changes you have. When the deploy started, a message in #jii-team (INFO Slack) is posted manually so the team knows there was an update.
 
-To make sure all features that need to go to Prod are tested, no features should be added to Dev shortly before a Prod deploy So we do a "feature freeze" on dev 24hrs before. During this feature freeze dev is not updated and a message about the new features in drafted. After this a tester can give a GO on the release (or a NOGO).
+To make sure all features that need to go to Prod are tested, no features should be added to Dev shortly before a Prod deploy. So we do a "feature freeze" on dev 24hrs before. During this feature freeze, dev is not updated and a message about the new features is drafted. After this, a tester can give a GO on the release (or a NOGO).
 
 ### Production environment (PROD)
 Deploying to PROD is important because we want the users to be able to use our newly developed features/fixes.
