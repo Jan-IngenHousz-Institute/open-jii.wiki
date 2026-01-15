@@ -1,5 +1,5 @@
 ## UX check procedures
-The UX check (User Experience check) validated that the issues was developed according to the (static) UX design + is a check to check UX is real practice.
+The UX check (User Experience check) validates that the issue was developed according to the (static) UX design + is a check to check UX in real practice.
 
 In Refinement: add label "Needs UX check” when appropriate.
 
