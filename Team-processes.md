@@ -65,3 +65,6 @@ A full deploy takes around 17 minutes.
 - PROD: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/production-release.yml
 - DEV: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/dev-release.yml
 
+## GitHub projects best practices
+- Remove yourself from Done stories, unless you want to say something about it in the standup. By removing yourself from the Done story, the Story-counter in the filterbar will show the number of things you are working on, so it act as a Work-In-Progress (WIP) counter. In general we should minimize WIP.
+
