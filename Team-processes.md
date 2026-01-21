@@ -7,7 +7,7 @@ UX check flow:
 1. After developing the story: developer moves it to “In Testing” lane and assigns UX'er (+ optionally notifies)
 2. 1. If UX check is done + all good: UXer removes label and adds Comment like: “UX check Done! You are the best!”
    2. If UX check is done + fix needed: UXer adds label “UX fix needed” and adds Comment about UX check details. When fix is applied: add label "Needs UX check” and notify UXer for retest.
-3. Tester (not the UXer) is responsible for moving the issue to "Done", unless the story has the "Approvedbytester" label. It needs to be put on Done by the UXer then.
+3. In general the Tester (not the UXer) is responsible for moving the issue to "Done", unless the story has the "Approvedbytester" label. It needs to be put on Done by the UXer then.
 
 ## Test procedure
 One step in the [DoD](https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Definition-of-Done-%E2%80%90-DoD) process is Testing. Testing is a responsibility of the (full) Development team, not only that of the Testing engineer/QA engineer. The team decides who should test what. Once a person is testing, this is the communication-process for it:
