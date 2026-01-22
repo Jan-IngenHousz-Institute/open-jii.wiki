@@ -67,4 +67,5 @@ A full deploy takes around 17 minutes.
 
 ## GitHub projects best practices
 - Remove yourself from Done stories, unless you want to say something about it in the standup. By removing yourself from the Done story, the Story-counter in the filterbar will show the number of things you/teammates are working on, so it acts as a Work-In-Progress (WIP) counter. In general we should minimize WIP.
+- we estimate all stories in SPs. Since the team is relatively new/changing new team members can use 1 SP = 1 manday (of an average dev/tester) as a guideline. Estimations are used by the PO to determine priority (Business value vs Effort), for rough planning of milestones and administration of subsidies. We know that estimates are uncertain, but it's always better then no estimate.
 
