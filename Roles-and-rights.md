@@ -13,14 +13,12 @@ An experiment is set up and owned by an 'admin' or 'owner' (interchangeable term
 
 The admin of an experiment can:
 * Set up the scope, description, visibility and various metadata for the experiment 
-* Connect and configure sensors and devices
 * Configure (manual) measurement instructions
 * Take (manual) measurements, as input for the experiment
 * View all (sensor) data and manipulate and/or analyse these, within or outside of the openJII environment
 * Adjust which parts of a hidden experiment can and cannot be viewed
-* Appoint and edit other admins (owners)
+* Appoint and edit other admins 
 * Appoint and edit 'members', who can view experiments and contribute to experiment data by taking (manual) measurements. Only the admin can edit these members and configure what they can and cannot view and contribute
-* Provide 'viewing rights' or 'view tokens', which allow non-admins and non-members to view private (hidden) experiments
 * Archive an experiment, removing it from the active experiments, but keeping the contents for (public) archiving purposes
 * In some cases, the admin can request the removal of all experiment data, which requires approval from an openJII platform administrator
 
