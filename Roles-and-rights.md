@@ -1,6 +1,16 @@
 This document describes which roles and rights are defined for the openJII platform.
 
-_(Currently in drafting phase, changes can still be made. Nothing is final, information below is simply indicative.)_
+_(Currently in drafting phase, changes can still be made. Nothing is final, information below is simply indicative.
+
+A roles page on docs.openjii.com is created as well, which can replace this page
+
+
+)_
+
+
+
+
+
 
 # Experiments
 
