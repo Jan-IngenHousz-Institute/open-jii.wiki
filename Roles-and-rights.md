@@ -38,7 +38,7 @@ A member of an experiment can:
 ## Experiment viewer
 An experiment viewer is appointed by an admin of an experiment. A viewer is someone who can only view (limited) parts of an experiment and data while it is set to 'private'. The experiment admin decides what a 'viewer' can and cannot see.
 
-### Experiment viewer rights
+### Experiment viewer rights (does not exist yet)
 A viewer of an experiment can:
 * View (limited) metadata of an experiment
 * View (limited parts of) the (measurement, sensor, etc.) data contained in the experiment
