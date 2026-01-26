@@ -71,7 +71,7 @@ A full deploy takes around 17 minutes.
 
 ## Documentation updates
 - Open VS code and create a new branch, like chore/docs
-- Change your texts and test locally `pnpm --filter ./apps/docs dev`
+- Change your texts and test locally `pnpm --filter ./apps/docs dev` on http://localhost:3010/docs/introduction/overview
 - Commit via VS Code, example: `chore(docs): new onboarding procedure`
 - Go to GitHub, lookup new branch, create Pull Request name it: `chore(docs): new onboarding procedure`, in description: check 'chore' with a x, add a description and strip all unneeded texts
 - enable auto-squash
