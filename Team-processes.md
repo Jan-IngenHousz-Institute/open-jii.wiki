@@ -78,3 +78,17 @@ A full deploy takes around 17 minutes.
 - wait for approval from team member(s)
 - Ask DevOps to deploy - this deploy is not linked to the platform.
 - Test and ask for deploy to PROD
+
+## Ready process and picking up work
+Since we are doing Scrumban, the Ready column is constantly filled with work. Most stories are refined in the weekly refinement, that is organised by the PO. If you have other things to refine (technical stories, tech debt), please create a story and notify PO.
+
+Ready work that is part of the current milestone can be picked up from the top of the Ready-column (it's sorted by the PO).
+
+## Scrumban
+We are doing a mix of scrum and Kanban
+- 3x standup per week
+- 1 refinement per week
+- we plan milestones (and keep space for unexpected things) so little ad hoc work
+- 1 retro per 4 or 6 weeks.
+- no sprints, so no sprint planning
+- Weekly Sync meeting with some technical people for JII (incl US based JIIers). Mostly technical alignment but sometimes looks like a demo as well.
