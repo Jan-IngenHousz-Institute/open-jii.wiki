@@ -80,9 +80,9 @@ A full deploy takes around 17 minutes.
 - Test and ask for deploy to PROD
 
 ## Ready process and picking up work
-Since we are doing Scrumban, the Ready column is constantly filled with work. Most stories are refined in the weekly refinement, that is organised by the PO. If you have other things to refine (technical stories, tech debt), please create a story and notify PO.
+Since we are doing Scrumban, the Ready column is constantly filled with new work. Most stories are refined in the weekly refinement, that is organised by the PO. If you have other things to refine (technical stories, tech debt), please create a story and notify PO.
 
-Ready work that is part of the current milestone can be picked up from the top of the Ready-column (it's sorted by the PO).
+Ready work that is part of the current milestone can be picked up **from the top** of the Ready-column (it's sorted by the PO).
 
 ## Scrumban
 We are doing a mix of scrum and Kanban
