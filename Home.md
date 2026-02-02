@@ -8,7 +8,7 @@ Welcome to the **openJII** Project Wiki! This space serves as the central docume
 - ✅ [Definition of Done (DoD)](https://github.com/Jan-IngenHousz-Institute/open-jii/wiki/Definition-of-Done-%E2%80%90-DoD)
 - 🚩 [Milestones](https://github.com/Jan-IngenHousz-Institute/open-jii/milestones)
 - 📋 [Project Board](https://github.com/orgs/Jan-IngenHousz-Institute/projects/1) 
-> Unless you are a contributor the Project board will not be accessible to you
+  > Unless you are a contributor the Project board will not be accessible to you
 
 ## Quick Links
 
