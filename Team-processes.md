@@ -50,11 +50,9 @@ To make sure all features that need to go to Prod are tested, no features should
 
 ### Production environment (PROD)
 Deploying to PROD is important because we want the users to be able to use our newly developed features/fixes.
-
-In the future we'd like to release more often, but for now once per week on set moment (tue/wed? time? TBD).
+Most deploys have no downtime, so can be done during the day and unannounced. Deploys that have downtime should be planned with PO and JII. 
 
 A release to PROD needs a manual trigger by DevOps/Lead-SEs.
-A release results in a bit of downtime for the platform depending on how deployment went(success/failure) .
 When the deploy started a message in #openii (JII-Lab Slack) is posted so the team knows there was an update and which features are included. Larger updates need an update in the Documentation changelog as well: https://docs.openjii.org/docs/introduction/changelog-release-notes
 
 By default the last commit of dev is released to Prod, but it is possible to choose an earlier one. For instance when last commit wasn't stable or tested.
