@@ -49,8 +49,9 @@ When they approve, a new release to DEV is started, which takes on average aroun
 To make sure all features that need to go to Prod are tested, no features should be added to Dev shortly before a Prod deploy. So we do a "feature freeze" on dev 24hrs before. During this feature freeze, dev is not updated and a message about the new features is drafted. After this, a tester can give a GO on the release (or a NOGO).
 
 ### Production environment (PROD)
-Deploying to PROD is important because we want the users to be able to use our newly developed features/fixes.
-Most deploys have no downtime, so can be done during the day and unannounced. Deploys that have downtime should be planned with PO and JII. 
+Deploying to PROD is important because we want the users to be able to use our newly developed features/fixes. Next to the immediate value it brings, it's the final test: usage by users. Any feedback can be processed quickly since the features are still top-of-min for developers.
+
+Most deploys have no downtime, so can be done during the day and unannounced. If something unexpected happens during these deploys, like downtime, the team and JII should be notified immediately. Deploys that have expected downtime should be planned with PO and JII. 
 
 A release to PROD needs a manual trigger by DevOps/Lead-SEs.
 When the deploy started a message in #openii (JII-Lab Slack) is posted so the team knows there was an update and which features are included. Larger updates need an update in the Documentation changelog as well: https://docs.openjii.org/docs/introduction/changelog-release-notes
