@@ -76,6 +76,7 @@ A release to PROD needs a manual trigger by DevOps/Lead-SEs this person - the in
 ## Documentation updates
 - Open Visual Studio Code and create a new branch, like chore/docs
 - Change your texts and test locally `pnpm --filter ./apps/docs dev` on http://localhost:3010/docs/introduction/overview
+- create a branch from Main, for instance: chore/docs-v12
 - Commit via VS Code, example: `chore(docs): new onboarding procedure`
 - Go to GitHub, lookup new branch, create Pull Request name it: `chore(docs): new onboarding procedure`, in description: check 'chore' with a x, add a description and strip all unneeded texts
 - enable auto-squash
