@@ -54,14 +54,16 @@ Deploying to PROD is important because we want the users to be able to use our n
 Most deploys have no downtime, so they can be done during the business day and unannounced.  Deploys that have expected downtime should be planned with PO and JII. 
 
 A release to PROD needs a manual trigger by DevOps/Lead-SEs this person - the release manager -  is responsible for (overseeing) a good release and communication - part can be delegated to others ofcourse.
+* By default the last commit of dev is released to Prod, but it is possible to choose an earlier one. For instance when last commit wasn't stable or tested.
 * The Release Manager does a check on the[ project board](https://github.com/orgs/Jan-IngenHousz-Institute/projects/1) if any untested/unfixed code will go to Prod. If so: he check with the tester and PO is this is okay
 * The Release Manager sends a message to #jii-team (INFO Slack) that a Prod deploy is running. (will be automated soon)
 * If something unexpected happens during these deploys, like downtime, the team and JII should be notified immediately.
+* A full deploy takes around 17 minutes.
 * On the day of the deploy a message in #openii (JII-Lab Slack) is posted by Dominik so the JII team knows there was an update and which features are included. Larger updates need an update in the Documentation changelog as well: https://docs.openjii.org/docs/introduction/changelog-release-notes
 
-By default the last commit of dev is released to Prod, but it is possible to choose an earlier one. For instance when last commit wasn't stable or tested.
 
-A full deploy takes around 17 minutes.
+
+
 
 **Logs of releases**
 - PROD: https://github.com/Jan-IngenHousz-Institute/open-jii/actions/workflows/production-release.yml
