@@ -51,11 +51,12 @@ To make sure all features that need to go to Prod are tested, no features should
 ### Production environment (PROD)
 Deploying to PROD is important because we want the users to be able to use our newly developed features/fixes. Next to the immediate value it brings, it's the final test: usage by users. Any user-feedback can be processed quickly since the features are still top-of-mind for developers.
 
-Most deploys have no downtime, so they can be done during the business day and unannounced. If something unexpected happens during these deploys, like downtime, the team and JII should be notified immediately. Deploys that have expected downtime should be planned with PO and JII. 
+Most deploys have no downtime, so they can be done during the business day and unannounced.  Deploys that have expected downtime should be planned with PO and JII. 
 
 A release to PROD needs a manual trigger by DevOps/Lead-SEs this person - the release manager -  is responsible for (overseeing) a good release and communication - part can be delegated to others ofcourse.
-* A check should be done with the tester and PO if any untested/unfixed code will go to Prod. 
-* The Release Manager sends a message to  #jii-team (INFO Slack) that a Prod deploy is running. (will be automated soon)
+* The Release Manager does a check on the project board if any untested/unfixed code will go to Prod. If so: he check with the tester and PO is this is okay
+* The Release Manager sends a message to #jii-team (INFO Slack) that a Prod deploy is running. (will be automated soon)
+* If something unexpected happens during these deploys, like downtime, the team and JII should be notified immediately.
 * On the day of the deploy a message in #openii (JII-Lab Slack) is posted by Dominik so the JII team knows there was an update and which features are included. Larger updates need an update in the Documentation changelog as well: https://docs.openjii.org/docs/introduction/changelog-release-notes
 
 By default the last commit of dev is released to Prod, but it is possible to choose an earlier one. For instance when last commit wasn't stable or tested.
