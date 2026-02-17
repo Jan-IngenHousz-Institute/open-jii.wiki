@@ -56,7 +56,7 @@ A release to PROD needs a manual trigger by DevOps/Lead-SEs this person - the in
 * The Release Manager does a check on the [project board](https://github.com/orgs/Jan-IngenHousz-Institute/projects/1) if any untested/unfixed code will go to Prod. If so: he checks with the tester and PO is this is okay.
 * The Release Manager sends a message to #jii-team (INFO Slack) that a Prod deploy is running. (will be automated soon)
 * If something unexpected happens during these deploys, like downtime, the team and JII should be notified immediately.
-* A full deploy takes around 17 minutes.
+* A full deploy takes on average around 17 minutes.
 * On the day of the deploy a message in #openii (JII-Lab Slack) is posted by Dominik so the JII team knows there was an update and which features are included. Larger updates need an update in the Documentation changelog as well: https://docs.openjii.org/docs/introduction/changelog-release-notes
 
 
