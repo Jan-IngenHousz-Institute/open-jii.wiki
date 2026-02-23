@@ -1,6 +1,8 @@
 ## Standup
-3 times per week, see agenda. 1st of the week has Team planning update
-If you cant join, please leave a message (incl update)
+* 3 times per week, see agenda. 
+* If you can't join, please leave a message (incl update) in Slack
+* Monday-standup has Team planning (holidays) update
+
 
 ## UX check procedures
 The UX check (User Experience check) validates that the issue was developed according to the (static) UX design + is a check to check UX in real practice.
