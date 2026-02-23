@@ -3,7 +3,7 @@ All processes below are only for the INFO development team.
 ## Standup
 * 3 times per week, see agenda. 
 * If you can't join, please leave a message (incl update) in Slack
-* Monday-standup has Team planning (holidays) update
+* Monday-standup starts with Team planning (holidays) update
 
 
 ## UX check procedures
