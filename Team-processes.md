@@ -10,8 +10,8 @@ We are doing a mix of scrum and Kanban
 - Weekly Sync meeting with some technical people for JII (incl US based JIIers). Mostly technical alignment but sometimes looks like a demo as well.
 
 ## Standup
-* 3 times per week, see agenda. 
-* If you can't join, please leave a message (incl update) in Slack
+* 3x per week, see agenda. 
+* If you can't join, please leave a message (incl update) in Slack. 
 * Monday-standup starts with Team planning (holidays) update
 
 ## Ready process and picking up work
