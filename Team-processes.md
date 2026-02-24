@@ -1,10 +1,23 @@
 All processes below are only for the INFO development team.
 
+## Scrumban
+We are doing a mix of scrum and Kanban
+- 3x standup per week
+- 1 refinement per week
+- we plan milestones (and keep space for unexpected things) so little ad hoc work
+- 1 retro per 4 or 6 weeks.
+- no sprints, so no sprint planning
+- Weekly Sync meeting with some technical people for JII (incl US based JIIers). Mostly technical alignment but sometimes looks like a demo as well.
+
 ## Standup
 * 3 times per week, see agenda. 
 * If you can't join, please leave a message (incl update) in Slack
 * Monday-standup starts with Team planning (holidays) update
 
+## Ready process and picking up work
+Since we are doing Scrumban, the Ready column is constantly filled with new work. Most stories are refined in the weekly refinement, that is organised by the PO. If you have other things to refine (technical stories, tech debt), please create a story and notify PO.
+
+Ready work that is part of the current milestone can be picked up **from the top** of the Ready-column (it's sorted by the PO).
 
 ## UX check procedures
 The UX check (User Experience check) validates that the issue was developed according to the (static) UX design + is a check to check UX in real practice.
@@ -92,16 +105,3 @@ A release to PROD needs a manual trigger by DevOps/Lead-SEs this person - the in
 - Ask DevOps to deploy - this deploy is not linked to the platform.
 - Test and ask for deploy to PROD
 
-## Ready process and picking up work
-Since we are doing Scrumban, the Ready column is constantly filled with new work. Most stories are refined in the weekly refinement, that is organised by the PO. If you have other things to refine (technical stories, tech debt), please create a story and notify PO.
-
-Ready work that is part of the current milestone can be picked up **from the top** of the Ready-column (it's sorted by the PO).
-
-## Scrumban
-We are doing a mix of scrum and Kanban
-- 3x standup per week
-- 1 refinement per week
-- we plan milestones (and keep space for unexpected things) so little ad hoc work
-- 1 retro per 4 or 6 weeks.
-- no sprints, so no sprint planning
-- Weekly Sync meeting with some technical people for JII (incl US based JIIers). Mostly technical alignment but sometimes looks like a demo as well.
