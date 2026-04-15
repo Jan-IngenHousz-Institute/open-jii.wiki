@@ -40,7 +40,7 @@ When a issue/story can be tested:
 
 When an issue is found:
 - if no clear bug:
-  - discuss with Proxy PO Oebe
+  - discuss with PO
   - notify developer via #jii-team and @mention developer
   - if final decision: put in Comment in github
 - if clear bug about a issue/story that was very recently developed
